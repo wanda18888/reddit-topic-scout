@@ -1,0 +1,5 @@
+{
+  "reddit_client_id": "REPLACE_WITH_YOUR_CLIENT_ID",
+  "reddit_client_secret": "REPLACE_WITH_YOUR_CLIENT_SECRET",
+  "reddit_proxy": ""
+}
